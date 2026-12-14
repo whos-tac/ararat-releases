@@ -36,6 +36,8 @@ A change is only as good as the evidence behind it.
 
 # One app, two modes
 
+Ark runs locally or on a backend you set up.
+
 | Ark | Jenesis |
 |---|---|
 | Builds software | Runs school and life |
@@ -59,9 +61,10 @@ Same core underneath.
 
 # Jev picks the model
 
-- Cheapest option that fits the work
-- Steps up for hard work or low scores
-- Learns from outcomes
+- Every model is classified: strengths, effort, cost, limits
+- Cheapest option that fits the work; steps up for hard work
+- Outcomes re-classify: promote, demote, explore
+- New models are researched and trialled first
 - Spreads load across providers
 
 ---

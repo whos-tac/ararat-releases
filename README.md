@@ -106,7 +106,7 @@ flowchart LR
 | **Parallel runs** | Many items at once, each isolated, so a slow or failing item blocks nothing else |
 | **Evidence** | Check results are tied to the exact diff they ran on, so a score always points at a specific change |
 | **You stay in control** | Permission modes from step-by-step approval to Turbo. File saves are verified. On Linux hosts agents run in a sandbox |
-| **Remote hosts** | Run plan steps on another machine, such as a home server, and follow them from the status bar |
+| **Your own backend** | Ark does not have to run on the laptop in front of you. Set up your own host, such as a home server or a VM, and Ark runs its agents and plan steps there. You follow and steer them from the desktop app, including from the status bar |
 | **Real editor** | IDE mode with find and replace, quick open and find in files on the same workspace the agents use |
 | **Hang protection** | A stuck agent is cancelled after a timeout and the work moves to another model |
 | **Limits aware** | When a provider hits its usage limit, another available model takes the turn until it resets |
@@ -116,8 +116,11 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="assets/ark-files-changed-dark.png" alt="Files island listing a task's changed files" width="440">
-  <img src="assets/ark-ide-editor-dark.png" alt="IDE mode with the editor and Find in Files" width="440">
+  <img src="assets/ark-files-changed-dark.png" alt="Files island listing a task's changed files" width="900">
+</p>
+
+<p align="center">
+  <img src="assets/ark-ide-editor-dark.png" alt="IDE mode with the editor and Find in Files" width="900">
 </p>
 
 ### Providers
@@ -134,16 +137,26 @@ You can mix them in one task: for example one model builds, another reviews.
 
 ## Jev
 
-Choosing a model for every role by hand does not scale past a few tasks. **Jev** picks the model and the effort level for each role automatically.
+Choosing a model for every role by hand does not scale past a few tasks. **Jev** is the part of Ark that decides, and it keeps learning.
 
-- Cheapest option that fits the kind of work. No overkill.
-- Steps up for hard work, or after a low review score.
-- Learns from outcomes: which model did well on which kind of task.
-- Spreads load, so one provider's limit does not stall the run.
-- You can still pin a model for any role.
+**1. Every model is classified.** Ark keeps a classification for each model: what it is best at (planning, bounded building, large mechanical work, review), which effort levels fit which kind of work, its cost and its limits. A model that has not been classified yet is researched first (vendor docs, model card, independent benchmarks), tried on one small item, and only then gets real work.
+
+**2. Jev picks per role.** For each task it reads the kind of work and chooses the cheapest model and effort that fits. It steps up only for hard work or after a low score. It spreads load so one provider's limit does not stall the run, and it never lets a model review its own work.
+
+**3. Outcomes re-classify.** Every finished item produces a score: review rating, findings, check results, fix rounds, time and usage. Jev stores those outcomes and feeds them back:
+
+| Signal | Effect |
+|---|---|
+| A model keeps scoring well on a kind of work | Promoted for that kind, or tried at a lower effort to save cost |
+| A model keeps needing fix rounds | Demoted for that kind, or given a higher effort |
+| A new model appears | Researched, trialled on a small item, then classified |
+| A model is rarely used | Gets a small exploration budget, so the classification does not go stale |
+| A provider hits a limit | Another available model takes the turn until it resets |
+
+You can still pin a model for any role. Jev is the default.
 
 <p align="center">
-  <img src="assets/slot-jev-routing.svg" alt="Slot: Jev routing" width="860">
+  <img src="assets/slot-jev-routing.svg" alt="Slot: Jev routing and re-classification" width="900">
 </p>
 
 ## Jenesis
@@ -166,8 +179,11 @@ On top of that:
 - **Voice mode:** planned.
 
 <p align="center">
-  <img src="assets/slot-jenesis-today.svg" alt="Slot: Jenesis Today view" width="420">
-  <img src="assets/slot-plasma-widgets.svg" alt="Slot: Plasma widgets" width="420">
+  <img src="assets/slot-jenesis-today.svg" alt="Slot: Jenesis Today view" width="900">
+</p>
+
+<p align="center">
+  <img src="assets/slot-plasma-widgets.svg" alt="Slot: Plasma widgets" width="900">
 </p>
 
 > Jenesis is in development. None of it is in the current installer, and the screenshots above will use test data only.
@@ -193,7 +209,7 @@ flowchart TB
 ```
 
 - **Tauri 2, Rust and React.** Native shell, small footprint, one codebase for Windows and Linux.
-- **Local first.** Your repos, worktrees and state live on your machine. Code only goes to the providers you sign in to.
+- **Local first, backend optional.** Your repos, worktrees and state live on your machine, or on a backend you run yourself. Code only goes to the providers you sign in to.
 - **Provider logins and API keys.** Subscription sign-ins and keys both work, through the Agent Client Protocol where it applies.
 - **Our own agent harness.** Jenesis uses its own Rust harness, inspired by open agent frameworks, with tool groups, a conversation store and a knowledge layer with source tracking.
 
@@ -205,7 +221,7 @@ Short version: most tools are one agent in one place. Ararat is a *team* of agen
 
 | Tool | What it is | Where it runs | Models | Parallel agents | Review |
 |---|---|---|---|---|---|
-| **Ark** | Workspace that runs agent teams | Local desktop | Claude, Codex, Gemini, API keys, custom | Worktree per builder | In the loop, different model than the builder, plus your checks stored on the diff |
+| **Ark** | Workspace that runs agent teams | Local desktop, or a backend you set up | Claude, Codex, Gemini, API keys, custom | Worktree per builder | In the loop, different model than the builder, plus your checks stored on the diff |
 | [Claude Code](https://claude.com/product/claude-code) | Anthropic's coding agent | Terminal, desktop (macOS, Linux, Windows), IDEs, web, mobile, Slack, GitHub | Anthropic models | Several tasks at once; "Projects" threads (beta, Team and Enterprise) | Separate Code Review product for PRs (Team and Enterprise, GitHub) |
 | [Codex CLI](https://github.com/openai/codex) | OpenAI's open-source (Apache-2.0) terminal agent | Local; Codex web, desktop app and IDE extensions exist too | Sign in with a ChatGPT plan or use an API key | Not described on its page | Not described on its page |
 | [Aider](https://aider.chat) | Terminal pair programmer | Local | Almost any LLM, including local models | Not described | Lints and tests after each change; auto-commits so you can diff and undo |
@@ -254,7 +270,7 @@ No. This repository only holds released installers and update files. The source 
 
 <details><summary><b>Does my code leave my machine?</b></summary>
 
-Ark runs locally. Code only goes to the providers you sign in to, under their own terms.
+Ark runs on your machine or on a backend you set up. Code only goes to the providers you sign in to, under their own terms.
 </details>
 
 <details><summary><b>Do I need a subscription?</b></summary>
