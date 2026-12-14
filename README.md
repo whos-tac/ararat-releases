@@ -154,7 +154,7 @@ Jenesis points the same idea at school and personal life: gather the sources, ke
 |---|---|
 | Moodle | Courses, assignments, deadlines |
 | WebUntis | Timetable and changes |
-| Mail | Reads and triages, drafts replies |
+| Mail | Gmail context and mail view |
 | Calendar | Reconciles deadlines and lessons with your calendar |
 
 On top of that:
@@ -212,7 +212,7 @@ Short version: most tools are one agent in one place. Ararat is a *team* of agen
 | [Cursor](https://cursor.com) | AI-first code editor | Local editor, cloud models | Multiple providers | Background agents in the product | No |
 | [OpenHands](https://github.com/All-Hands-AI/OpenHands) | Open-source agent platform | Local or hosted, in a sandbox | Many providers | Yes, in sandboxes | No |
 | [Devin](https://devin.ai) | Hosted autonomous software engineer | Cloud | Vendor's | Yes, hosted | Vendor-managed |
-| [Conductor](https://conductor.build) | Mac app that runs Claude Code agents side by side in worktrees | Local, macOS | Claude Code (and Codex) | Yes, worktree per agent | No, you review |
+| [Conductor](https://conductor.build) | Mac app that runs Claude Code agents side by side in worktrees | Local, macOS | Claude Code (check their site for others) | Yes, worktree per agent | No, you review |
 | [Sculptor](https://imbue.com/sculptor/) | Imbue's UI for running coding agents in parallel containers | Local | Claude Code | Yes, containers | No, you review |
 
 Where Ark is different: the reviewer and the owner checks are part of the loop, not something you do afterwards, and the model choice per role is automatic (Jev). Where others are better: Cursor is a far more polished editor, Aider and Codex CLI are lighter and open source, Devin needs no machine of yours, and Conductor is a more mature parallel runner today if you live on a Mac.
