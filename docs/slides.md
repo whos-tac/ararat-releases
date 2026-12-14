@@ -61,11 +61,12 @@ Same core underneath.
 
 # Jev picks the model
 
-- Every model is classified: strengths, effort, cost, limits
-- Cheapest option that fits the work; steps up for hard work
-- Outcomes re-classify: promote, demote, explore
-- New models are researched and trialled first
-- Spreads load across providers
+- Class table: tier, strengths, effort levels
+- Cheapest sufficient tier; steps up on hard work or a score under 7
+- Learns from recorded runs; explores rarely used models
+- New models: research, then one trial item, then assignable
+- Load and provider caps respected
+- On dev now. Self-updating classes and settings screen in progress
 
 ---
 

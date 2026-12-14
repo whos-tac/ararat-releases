@@ -137,23 +137,30 @@ You can mix them in one task: for example one model builds, another reviews.
 
 ## Jev
 
-Choosing a model for every role by hand does not scale past a few tasks. **Jev** is the part of Ark that decides, and it keeps learning.
+Choosing a model for every role by hand does not scale past a few tasks. **Jev** is the part of Ark that decides, and it learns from results. It is built and merged on the development branch. It is **not in the 0.3.0 installer yet**.
 
-**1. Every model is classified.** Ark keeps a classification for each model: what it is best at (planning, bounded building, large mechanical work, review), which effort levels fit which kind of work, its cost and its limits. A model that has not been classified yet is researched first (vendor docs, model card, independent benchmarks), tried on one small item, and only then gets real work.
+**Classified models.** Ark keeps a class table: each model's tier (light, standard, strong, lead), strengths such as coding, planning, research, design and review, the effort levels it advertises, and flags such as "never default". The highest effort levels (`xhigh`, `max`) are reserved for an explicit choice by you. Jev never raises to them on its own.
 
-**2. Jev picks per role.** For each task it reads the kind of work and chooses the cheapest model and effort that fits. It steps up only for hard work or after a low score. It spreads load so one provider's limit does not stall the run, and it never lets a model review its own work.
+**Picking.** For every role Jev ranks the eligible models and takes the cheapest tier that is sufficient for the task kind and difficulty, then the best score. Task kinds today: `ui`, `backend`, `rust`, `plan`, `research`, `review`.
+- Complex work, or each retry after a failed or low-scoring attempt (review below 7), steps one tier up. A setting, off by default, can ask you to confirm tier increases.
+- A reviewer is never the model that built the change.
+- A model marked "never default" is only used once it has proven itself on that kind of work.
+- Load and limits count: running jobs lower a model's score, and per-provider caps apply, for example a usage ceiling for Codex and a limit on parallel Claude runs.
 
-**3. Outcomes re-classify.** Every finished item produces a score: review rating, findings, check results, fix rounds, time and usage. Jev stores those outcomes and feeds them back:
+**Learning.** Every finished run is recorded per model and task kind: success, mean review score, time and usage. Two runs are enough to start adjusting the score up or down. From five runs an efficiency bonus applies. A model with fewer than three runs for a kind can be given a small exploration share so it gets a fair chance.
 
-| Signal | Effect |
+**New models.** A model a provider advertises that the class table does not know stays unassignable. It is queued for research (vendor docs, benchmarks), then must pass one small trial item with a review score of 7 or more before it gets an entry.
+
+| Part | State |
 |---|---|
-| A model keeps scoring well on a kind of work | Promoted for that kind, or tried at a lower effort to save cost |
-| A model keeps needing fix rounds | Demoted for that kind, or given a higher effort |
-| A new model appears | Researched, trialled on a small item, then classified |
-| A model is rarely used | Gets a small exploration budget, so the classification does not go stale |
-| A provider hits a limit | Another available model takes the turn until it resets |
+| Outcome store | Merged on dev |
+| Scoring: kind, tier step-up, learning, efficiency, exploration, load caps | Merged on dev |
+| New-model intake queue | Merged on dev |
+| Auto and suggest-only modes, task kinds | Merged on dev |
+| Class table that updates itself (promote, demote from outcomes) | In progress |
+| Settings screen for Jev | In progress |
 
-You can still pin a model for any role. Jev is the default.
+You can still pin a model for any role.
 
 <p align="center">
   <img src="assets/slot-jev-routing.svg" alt="Slot: Jev routing and re-classification" width="900">
@@ -255,7 +262,7 @@ Where Jenesis is different: it knows about school sources out of the box and kee
 | Area | State |
 |---|---|
 | Ark workspace, roles, parallel runs, reviewer, owner checks | Released |
-| Jev auto model selection | In development |
+| Jev auto model selection | Merged on dev, not in the installer yet. Self-updating classification and settings screen in progress |
 | Linux desktop build | In testing |
 | Jenesis: Moodle, WebUntis, mail, calendar | In development |
 | KDE Plasma widgets | In development |
