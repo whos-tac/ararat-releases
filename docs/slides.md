@@ -2,12 +2,12 @@
 marp: true
 theme: default
 paginate: true
-backgroundColor: "#14111f"
+backgroundColor: "#13111c"
 color: "#e6e1ff"
 style: |
   h1, h2 { color: #b9a7ff; }
-  img { background: transparent; }
   a { color: #6fd3ff; }
+  table { font-size: 0.65em; }
 ---
 
 <!-- _paginate: false -->
@@ -15,19 +15,39 @@ style: |
 
 ---
 
-# One app, two modes
+# The problem
 
-**Ark** builds, reviews and verifies code with agents.
+AI writes code fast. Trusting it is slow.
 
-**Jenesis** handles Moodle, WebUntis, mail and calendar (in development).
+- One agent, one chat, one diff to read by hand
+- A green tick that only means "the model said so"
 
 ---
 
-# Ark: agents that build, review and verify
+# The bet
+
+A change is only as good as the evidence behind it.
+
+- The writer is never the judge
+- Agents work in parallel without colliding
+- Your own checks run on the exact diff
+
+---
+
+# One app, two modes
+
+| Ark | Jenesis |
+|---|---|
+| Builds software | Runs school and life |
+| Ships today | In development |
+
+Same core underneath.
+
+---
+
+# Ark: the loop
 
 ![w:1000](../assets/pipeline.svg)
-
-Each builder works in its own Git worktree. The reviewer never reviews its own work.
 
 ---
 
@@ -37,34 +57,39 @@ Each builder works in its own Git worktree. The reviewer never reviews its own w
 
 ---
 
-# Why it is different
+# Jev picks the model
 
-- Roles: lead, builder, reviewer, verifier
-- Parallel runs with merge handling
-- Jev picks the cheapest model that fits
-- Your providers, your keys, your control
-- Checks kept as evidence
+- Cheapest option that fits the work
+- Steps up for hard work or low scores
+- Learns from outcomes
+- Spreads load across providers
 
 ---
 
-# A real editor too
+# Jenesis
 
-![w:430](../assets/ark-files-changed-dark.png) ![w:430](../assets/ark-ide-editor-dark.png)
+Moodle, WebUntis, mail, calendar in one place.
+
+Today view · source-linked tasks · offline queue · Plasma widgets
+
+---
+
+# How it compares
+
+| | Ark | Claude Code | Codex CLI | Aider | Conductor |
+|---|---|---|---|---|---|
+| Parallel isolated agents | Yes | Manual | Manual | No | Yes |
+| Independent review in loop | Yes | No | No | No | No |
+| Auto model choice | Yes | No | No | No | No |
+
+Details and sources in the README.
 
 ---
 
 # Get it
 
-Download **Ark_&lt;version&gt;_x64-setup.exe** from the Releases page.
+**Ark_&lt;version&gt;_x64-setup.exe**
 
-Signed updates. Windows 11 x64. Linux build in testing.
+github.com/whos-tac/ararat-releases
 
-**github.com/whos-tac/ararat-releases**
-
----
-
-# Coming next
-
-- Jenesis: Moodle, WebUntis, mail, calendar
-- KDE Plasma widgets
-- Voice mode
+Windows 11 x64 · signed updates · Linux in testing
