@@ -76,11 +76,13 @@ Today view · source-linked tasks · offline queue · Plasma widgets
 
 # How it compares
 
-| | Ark | Claude Code | Codex CLI | Aider | Conductor |
-|---|---|---|---|---|---|
-| Parallel isolated agents | Yes | Manual | Manual | No | Yes |
-| Independent review in loop | Yes | No | No | No | No |
-| Auto model choice | Yes | No | No | No | No |
+| | Ark | Others |
+|---|---|---|
+| Parallel agents | Yes | Common now |
+| Multi-model | Yes | Common now |
+| Review | Mandatory, different model, in every local run | Often a separate PR product |
+| Your checks as stored evidence | Yes | Not described |
+| Auto model choice per role | Jev | Auto modes exist (e.g. Cursor) |
 
 Details and sources in the README.
 

@@ -199,23 +199,27 @@ flowchart TB
 
 ## How it compares
 
-Short version: most tools are one agent in one place. Ararat is a *team* of agents with a judge, plus a life-side that shares the same core. Facts below come from each vendor's public pages and docs as of December 2026. Products change quickly, so check their pages before you decide.
+Short version: most tools are one agent in one place. Ararat is a *team* of agents with a judge, plus a life-side that shares the same core. Facts below come from each product's own public pages, read in December 2026.
 
 ### Ark vs coding tools
 
-| Tool | What it is | Where it runs | Models | Parallel isolated agents | Independent review as a built-in step |
+| Tool | What it is | Where it runs | Models | Parallel agents | Review |
 |---|---|---|---|---|---|
-| **Ark** | Workspace that runs agent teams | Local desktop | Claude, Codex, Gemini, API keys, custom | Yes, worktree per builder | Yes, different model than builder |
-| [Claude Code](https://www.anthropic.com/claude-code) | Anthropic's coding agent (terminal, IDE, desktop) | Local | Anthropic models | Via sub-agents and your own worktrees | Not by default |
-| [Codex CLI](https://github.com/openai/codex) | OpenAI's open-source terminal agent | Local | OpenAI models | Run several yourself | Not by default |
-| [Aider](https://aider.chat) | Open-source terminal pair programmer | Local | Many providers | One session at a time | No |
-| [Cursor](https://cursor.com) | AI-first code editor | Local editor, cloud models | Multiple providers | Background agents in the product | No |
-| [OpenHands](https://github.com/All-Hands-AI/OpenHands) | Open-source agent platform | Local or hosted, in a sandbox | Many providers | Yes, in sandboxes | No |
-| [Devin](https://devin.ai) | Hosted autonomous software engineer | Cloud | Vendor's | Yes, hosted | Vendor-managed |
-| [Conductor](https://conductor.build) | Mac app that runs Claude Code agents side by side in worktrees | Local, macOS | Claude Code (check their site for others) | Yes, worktree per agent | No, you review |
-| [Sculptor](https://imbue.com/sculptor/) | Imbue's UI for running coding agents in parallel containers | Local | Claude Code | Yes, containers | No, you review |
+| **Ark** | Workspace that runs agent teams | Local desktop | Claude, Codex, Gemini, API keys, custom | Worktree per builder | In the loop, different model than the builder, plus your checks stored on the diff |
+| [Claude Code](https://claude.com/product/claude-code) | Anthropic's coding agent | Terminal, desktop (macOS, Linux, Windows), IDEs, web, mobile, Slack, GitHub | Anthropic models | Several tasks at once; "Projects" threads (beta, Team and Enterprise) | Separate Code Review product for PRs (Team and Enterprise, GitHub) |
+| [Codex CLI](https://github.com/openai/codex) | OpenAI's open-source (Apache-2.0) terminal agent | Local; Codex web, desktop app and IDE extensions exist too | Sign in with a ChatGPT plan or use an API key | Not described on its page | Not described on its page |
+| [Aider](https://aider.chat) | Terminal pair programmer | Local | Almost any LLM, including local models | Not described | Lints and tests after each change; auto-commits so you can diff and undo |
+| [Cursor](https://cursor.com) | AI coding product | Desktop app, CLI and cloud agents | Several vendors plus its own, with Auto | Agents in parallel, including cloud fleets | Separate Code Review product for GitHub PRs |
+| [OpenHands](https://github.com/All-Hands-AI/OpenHands) | Open-source (MIT), self-hosted control center for coding agents | Local by default; Docker, VMs or cloud backends | Any LLM; can also drive Claude Code, Codex, Gemini CLI and others | Several at once with one container per conversation | Not described on its page |
+| [Devin](https://devin.ai) | Autonomous software engineer | Cloud, desktop and CLI | Mixes several frontier models | Splits large tasks across parallel cloud agents | Devin Review product |
+| [Conductor](https://www.conductor.build) | Platform for running teams of coding agents | macOS and iOS apps, cloud sandboxes | Runs Claude Code, Codex, Cursor, OpenCode, Antigravity and others with your own accounts | Yes | Changes panel; no automatic independent review described |
+| [Sculptor](https://imbue.com/sculptor/) | Imbue's desktop app for parallel agents | Mac (Apple Silicon) and Linux | Claude Code; Codex added with an OpenAI API key | One container per agent | Flags likely merge conflicts; you review |
 
-Where Ark is different: the reviewer and the owner checks are part of the loop, not something you do afterwards, and the model choice per role is automatic (Jev). Where others are better: Cursor is a far more polished editor, Aider and Codex CLI are lighter and open source, Devin needs no machine of yours, and Conductor is a more mature parallel runner today if you live on a Mac.
+What this shows: the field has caught up on parallel agents and multi-model support, and several tools now sell a review product. What Ark bets on is different. Review and your own checks are not an add-on for PRs. They are a mandatory step of every local run, done by a different model than the builder, with the result stored against the exact diff. Jev then chooses models per role automatically.
+
+Where the others are better: Cursor is a full editor with a large product behind it, Aider and Codex CLI are light and open source, Devin and Conductor Cloud need no machine of yours, and Claude Code reaches far more surfaces. Ark is a young local app.
+
+Sources: each tool's own page linked above, read on 14 December 2026. Products change quickly, so check before you decide.
 
 ### Jenesis vs school and planning tools
 
