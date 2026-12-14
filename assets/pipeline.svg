@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1200" height="220" rx="20" fill="#14111f"/>
+<path id="p" d="M150 100 H1050" stroke="#7c6bb0" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+<g text-anchor="middle" fill="#fff">
+<g><circle cx="150" cy="100" r="42" fill="#2a2150" stroke="#b9a7ff" stroke-width="2"/><text x="150" y="108" font-size="26">📝</text><text x="150" y="172" font-size="18" font-weight="700">Task</text><text x="150" y="194" font-size="13" fill="#a79fd0">you describe it</text></g>
+<g><circle cx="450" cy="100" r="42" fill="#2a2150" stroke="#b9a7ff" stroke-width="2"/><text x="450" y="108" font-size="26">🔨</text><text x="450" y="172" font-size="18" font-weight="700">Build</text><text x="450" y="194" font-size="13" fill="#a79fd0">agents, own worktrees</text></g>
+<g><circle cx="750" cy="100" r="42" fill="#2a2150" stroke="#b9a7ff" stroke-width="2"/><text x="750" y="108" font-size="26">🔍</text><text x="750" y="172" font-size="18" font-weight="700">Review</text><text x="750" y="194" font-size="13" fill="#a79fd0">independent reviewer</text></g>
+<g><circle cx="1050" cy="100" r="42" fill="#2a2150" stroke="#b9a7ff" stroke-width="2"/><text x="1050" y="108" font-size="26">✅</text><text x="1050" y="172" font-size="18" font-weight="700">Verify</text><text x="1050" y="194" font-size="13" fill="#a79fd0">owner checks as evidence</text></g>
+</g>
+<circle r="9" fill="#6fd3ff"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+</svg>

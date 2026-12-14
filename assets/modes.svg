@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1200" height="240" rx="20" fill="#14111f"/>
+<g><rect x="40" y="30" width="520" height="180" rx="16" fill="#2a2150" stroke="#b9a7ff" stroke-width="2"><animate attributeName="stroke-opacity" values="1;.2;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="70" y="82" font-size="30" font-weight="800" fill="#b9a7ff">Ark</text><text x="70" y="116" font-size="17" fill="#e6e1ff">Local engineering workspace</text>
+<text x="70" y="150" font-size="14" fill="#a79fd0">Claude · Codex · Gemini in git worktrees</text><text x="70" y="174" font-size="14" fill="#a79fd0">Reviewer, owner checks, parallel runs, Jev model routing</text></g>
+<g><rect x="640" y="30" width="520" height="180" rx="16" fill="#1b2f3a" stroke="#6fd3ff" stroke-width="2"><animate attributeName="stroke-opacity" values=".2;1;.2" dur="6s" repeatCount="indefinite"/></rect>
+<text x="670" y="82" font-size="30" font-weight="800" fill="#6fd3ff">Jenesis</text><text x="670" y="116" font-size="17" fill="#e1f5ff">Personal and school assistant</text>
+<text x="670" y="150" font-size="14" fill="#8fb8c8">Moodle · WebUntis · mail · calendar</text><text x="670" y="174" font-size="14" fill="#8fb8c8">Plasma widgets, offline queue, voice mode (coming)</text></g>
+<text x="600" y="126" text-anchor="middle" font-size="26" fill="#fff">⇄</text>
+</svg>

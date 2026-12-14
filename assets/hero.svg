@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14111f"/><stop offset="1" stop-color="#2a2150"/></linearGradient>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#b9a7ff"/><stop offset="1" stop-color="#6fd3ff"/></linearGradient>
+</defs>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+<g fill="none" stroke="#7c6bb0" stroke-opacity=".25"><path d="M0 300 Q300 220 600 280 T1200 240"/><path d="M0 330 Q300 250 600 310 T1200 270"/></g>
+<g fill="#b9a7ff">
+<circle cx="140" cy="70" r="3"><animate attributeName="cy" values="70;50;70" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="1040" cy="90" r="4"><animate attributeName="cy" values="90;65;90" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;1;.2" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="900" cy="300" r="3"><animate attributeName="cy" values="300;280;300" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="260" cy="310" r="3"><animate attributeName="cy" values="310;290;310" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;1;.2" dur="7s" repeatCount="indefinite"/></circle>
+</g>
+<text x="600" y="150" text-anchor="middle" font-size="84" font-weight="800" fill="url(#t)" letter-spacing="6">ARARAT
+<animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/></text>
+<text x="600" y="205" text-anchor="middle" font-size="26" fill="#e6e1ff">One desktop app. Two modes.</text>
+<text x="600" y="245" text-anchor="middle" font-size="18" fill="#a79fd0">Ark builds and verifies code with AI agents  ·  Jenesis keeps school and life in order</text>
+<rect x="470" y="272" width="260" height="4" rx="2" fill="#ffffff" fill-opacity=".1"/>
+<rect x="470" y="272" width="60" height="4" rx="2" fill="url(#t)"><animate attributeName="x" values="470;670;470" dur="3s" repeatCount="indefinite"/></rect>
+</svg>
