@@ -15,9 +15,11 @@ style: |
 
 ---
 
-# Two modes, one app
+# One app, two modes
 
-![w:1000](../assets/modes.svg)
+**Ark** builds, reviews and verifies code with agents.
+
+**Jenesis** handles Moodle, WebUntis, mail and calendar (in development).
 
 ---
 
