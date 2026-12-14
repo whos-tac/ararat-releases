@@ -225,10 +225,12 @@ Sources: each tool's own page linked above, read on 14 December 2026. Products c
 
 | Tool | What it is | Does Jenesis overlap? |
 |---|---|---|
-| [Moodle app](https://moodle.com/app/) | Official mobile client for Moodle | Jenesis reads the same data, then merges it with timetable, mail and calendar |
-| [Untis Mobile](https://www.untis.at) | Timetable app for schools using Untis | Jenesis reads WebUntis too and turns changes into tasks |
-| [Motion](https://www.usemotion.com) | AI calendar that auto-schedules tasks | Similar scheduling idea. Jenesis is local, school-aware and uses your own model logins |
-| [Notion AI](https://www.notion.com/product/ai) | AI inside Notion workspaces | Notion is the workspace you fill in. Jenesis pulls from your existing school sources |
+| [Moodle app](https://docs.moodle.org/en/Moodle_app) | Official mobile app for Moodle: offline course content, notifications, quizzes, forums, grades | Jenesis reads the same Moodle data, then merges it with timetable, mail and calendar |
+| [Untis](https://www.untis.com/) | School platform for timetables, substitutions, class records and messages, with the Untis Mobile app | Jenesis reads WebUntis too and turns changes into tasks and calendar entries |
+| [Motion](https://www.usemotion.com) | AI calendar and task planner that time-blocks work, reschedules, and gathers tasks from email | Same scheduling idea. Jenesis is local, school-aware and runs on your own model logins |
+| [Notion AI](https://www.notion.com/product/ai) | AI agent inside Notion that works on your pages and databases and searches connected apps | Notion is the workspace you fill in. Jenesis pulls from the school sources you already have |
+
+Sources: each product's own page linked above, read on 14 December 2026.
 
 Where Jenesis is different: it knows about school sources out of the box and keeps every task linked to where it came from. Where it is behind: those products are finished, polished and available now. Jenesis is not shipped yet.
 
