@@ -26,7 +26,10 @@
 </p>
 
 <p align="center">
-  <img src="assets/ark-workspace-light.png" alt="Ark workspace: the lead agent's conversation beside the Diff island" width="900">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/shots/ark-workspace-dark.png">
+    <img src="assets/shots/ark-workspace-light.png" alt="Ark workspace: the lead agent beside the Diff island" width="900">
+  </picture>
 </p>
 
 ## The idea
@@ -44,7 +47,7 @@ The second half of the bet is that the same machinery should run the rest of a s
 | Status | Ships today (0.3.0 pre-release) | In development, not in the installer yet |
 
 <p align="center">
-  <img src="assets/slot-mode-switch.svg" alt="Slot: switching between Ark and Jenesis" width="860">
+  <img src="assets/gif/01-mode-switch.gif" alt="Switching between Ark and Jenesis" width="900">
 </p>
 
 This repository only holds installers and update files. The source is private.
@@ -97,7 +100,11 @@ flowchart LR
 ```
 
 <p align="center">
-  <img src="assets/slot-ark-fleet-run.svg" alt="Slot: Ark fleet run" width="860">
+  <img src="assets/gif/02-fleet-run.gif" alt="Ark fleet run: parallel builders, reviewer, checks" width="900">
+</p>
+
+<p align="center">
+  <img src="assets/shots/ark-fleet-running-light.png" alt="Fleet running several tasks at once" width="900">
 </p>
 
 | | |
@@ -112,11 +119,14 @@ flowchart LR
 | **Limits aware** | When a provider hits its usage limit, another available model takes the turn until it resets |
 
 <p align="center">
-  <img src="assets/slot-review-evidence.svg" alt="Slot: review and evidence" width="860">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/shots/ark-fleet-review-dark.png">
+    <img src="assets/shots/ark-fleet-review-light.png" alt="Review score, findings and check evidence on one diff" width="900">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="assets/ark-files-changed-dark.png" alt="Files island listing a task's changed files" width="900">
+  <img src="assets/shots/ark-review-dst-light.png" alt="Reviewer finds a P1 and a P2 and sends them back to the builder" width="900">
 </p>
 
 <p align="center">
@@ -124,6 +134,10 @@ flowchart LR
 </p>
 
 ### Providers
+
+<p align="center">
+  <img src="assets/shots/ark-settings-providers-light.png" alt="Provider settings" width="900">
+</p>
 
 | Provider | How you sign in |
 |---|---|
@@ -163,7 +177,15 @@ Choosing a model for every role by hand does not scale past a few tasks. **Jev**
 You can still pin a model for any role.
 
 <p align="center">
-  <img src="assets/slot-jev-routing.svg" alt="Slot: Jev routing and re-classification" width="900">
+  <img src="assets/gif/03-jev-and-usage.gif" alt="Jev routing and usage gauges" width="900">
+</p>
+
+<p align="center">
+  <img src="assets/shots/ark-plan-jev-light.png" alt="Jev proposes a model class per plan step" width="900">
+</p>
+
+<p align="center">
+  <img src="assets/shots/ark-usage-gauges-light.png" alt="Usage gauges per provider" width="900">
 </p>
 
 ## Jenesis
@@ -186,14 +208,21 @@ On top of that:
 - **Voice mode:** planned.
 
 <p align="center">
-  <img src="assets/slot-jenesis-today.svg" alt="Slot: Jenesis Today view" width="900">
+  <img src="assets/gif/04-jenesis-today.gif" alt="Jenesis Today view" width="900">
 </p>
 
 <p align="center">
-  <img src="assets/slot-plasma-widgets.svg" alt="Slot: Plasma widgets" width="900">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/shots/jenesis-today-dark.png">
+    <img src="assets/shots/jenesis-today-light.png" alt="Today: timetable, deadlines and mail in one list" width="900">
+  </picture>
 </p>
 
-> Jenesis is in development. None of it is in the current installer, and the screenshots above will use test data only.
+<p align="center">
+  <img src="assets/gif/05-jenesis-mail-tasks-calendar.gif" alt="Jenesis mail, tasks and calendar" width="900">
+</p>
+
+> Jenesis is in development and not in the current installer. All data shown is fictional demo data (a made-up school, people and projects). KDE Plasma widgets have no capture yet.
 
 ## Under the hood
 

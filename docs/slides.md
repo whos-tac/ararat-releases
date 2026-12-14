@@ -55,7 +55,7 @@ Same core underneath.
 
 # See it
 
-![w:760](../assets/ark-workspace-light.png)
+![w:760](../assets/shots/ark-workspace-light.png)
 
 ---
 
@@ -89,6 +89,24 @@ Today view · source-linked tasks · offline queue · Plasma widgets
 | Auto model choice per role | Jev | Auto modes exist (e.g. Cursor) |
 
 Details and sources in the README.
+
+---
+
+# Fleet run
+
+![w:900](../assets/gif/02-fleet-run.gif)
+
+---
+
+# Jev and usage
+
+![w:900](../assets/gif/03-jev-and-usage.gif)
+
+---
+
+# Jenesis Today (demo data)
+
+![w:900](../assets/gif/04-jenesis-today.gif)
 
 ---
 
