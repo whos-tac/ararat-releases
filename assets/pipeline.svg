@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1200" height="170" rx="14" fill="#13111c" stroke="#2c2842"/>
+<path id="p" d="M170 70 H1030" stroke="#3a3560" stroke-width="2" fill="none"/>
+<g text-anchor="middle" fill="#f2efff">
+<rect x="90" y="40" width="160" height="60" rx="10" fill="#1e1b30" stroke="#5b4fa0"/><text x="170" y="76" font-size="18" font-weight="600">Task</text>
+<rect x="390" y="40" width="160" height="60" rx="10" fill="#1e1b30" stroke="#5b4fa0"/><text x="470" y="76" font-size="18" font-weight="600">Build</text>
+<rect x="650" y="40" width="160" height="60" rx="10" fill="#1e1b30" stroke="#5b4fa0"/><text x="730" y="76" font-size="18" font-weight="600">Review</text>
+<rect x="950" y="40" width="160" height="60" rx="10" fill="#1e1b30" stroke="#5b4fa0"/><text x="1030" y="76" font-size="18" font-weight="600">Verify</text>
+<g font-size="13" fill="#8f89b3"><text x="170" y="132">you describe it</text><text x="470" y="132">one worktree per builder</text><text x="730" y="132">different model than builder</text><text x="1030" y="132">tests, build, diff check</text></g>
+</g>
+<circle r="6" fill="#8d7dff"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+</svg>
