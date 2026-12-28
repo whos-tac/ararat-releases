@@ -37,13 +37,15 @@ AI writes code fast, and trusting it is slow.
 
 Today · Calendar · School · Mail · Assistant
 
-It asks before it sends or changes anything on your behalf.
+![w:760](../assets/shots/today-light.png)
 
 ---
 
 # Ark: the Auto run
 
 ![w:1000](../assets/pipeline.svg)
+
+![w:520](../assets/shots/ark-task-light.png)
 
 ---
 

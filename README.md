@@ -22,7 +22,12 @@
   <a href="release-notes/1.0.0.md">1.0 notes</a>
 </p>
 
-<!-- picture 1: Jenesis Today, laptop, light and dark -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/shots/today-dark.png">
+    <img src="assets/shots/today-light.png" alt="Jenesis Today: the next lesson, the day as a strip and the to-do list" width="900">
+  </picture>
+</p>
 
 ## The idea
 
@@ -39,7 +44,9 @@ The same app has a second side for building software with coding agents, where a
 
 1.0 is a redesign of the whole app: fewer screens, one top bar, one side panel, the same layout ideas on laptop and phone, and an ibex.
 
-<!-- picture 2: switching between Jenesis and Ark -->
+<p align="center">
+  <img src="assets/gif/mode-switch.gif" alt="Switching between Jenesis and Ark" width="900">
+</p>
 
 ## Install
 
@@ -77,21 +84,41 @@ Five places, each with one job. Search reaches all of them.
 | **Mail** | Gmail folders, reading, writing, replying, forwarding, attachments, archive, bin and star. A mail leaves only when you send it |
 | **Assistant** | Chat, projects, requests waiting for your approval, what it remembers and what it did |
 
-<!-- picture 3: Calendar week with lessons and appointments -->
-<!-- picture 4: a School subject page -->
-<!-- picture 5: Mail with a message open -->
+<p align="center">
+  <img src="assets/gif/jenesis-tour.gif" alt="Going through Today, Calendar, School and Mail" width="900">
+</p>
+
+<p align="center">
+  <img src="assets/shots/calendar.png" alt="Calendar week with lessons and appointments" width="900">
+</p>
+
+<p align="center">
+  <img src="assets/shots/school.png" alt="School with every subject, what is due and grades" width="900">
+</p>
+
+<p align="center">
+  <img src="assets/shots/mail.png" alt="Mail with a message open and a to-do found in it" width="900">
+</p>
 
 ### Practice
 
 Practice is built on your own NotebookLM notebooks: read them, ask questions with cited answers, and make study material from their sources.
 
-<!-- picture 6: Practice, a notebook with study material -->
+<p align="center">
+  <img src="assets/gif/practice.gif" alt="Opening a notebook and asking its sources a question" width="900">
+</p>
+
+<p align="center">
+  <img src="assets/shots/practice.png" alt="Practice: sources, study material and a cited answer" width="900">
+</p>
 
 ### Assistant
 
 Questions about your own records (what is due, when is the next exam, what is waiting for approval) are answered from the data your server collected. With the Gemini connection set up, the same chat also answers everything else, shows the answer while it is written and takes a picture or file with the question.
 
-<!-- picture 7: Assistant chat with an answer about the week -->
+<p align="center">
+  <img src="assets/shots/assistant.png" alt="The Assistant listing what is due this week" width="900">
+</p>
 
 > **About the NotebookLM and Gemini connections.** Google offers no official interface for either use here. Ararat signs in with browser cookies kept on your own server. This can stop working at any time, and those cookies open your whole Google account. Both are off until you sign in yourself.
 
@@ -105,7 +132,13 @@ The phone app is a web app that your Jenesis server delivers. Add it to the home
 
 Connecting accounts is done from the laptop or the server, not from the phone.
 
-<!-- picture 8: three phone screens: Today, Calendar, Mail -->
+<p align="center">
+  <img src="assets/shots/phone-three.png" alt="The phone app: Today, Calendar and Mail" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/gif/phone-tour.gif" alt="Going through the five places on a phone" width="300">
+</p>
 
 ## Ark
 
@@ -129,9 +162,24 @@ The check result and the review are tied to the exact change they looked at. Ark
 | **Extend it** | MCP connectors, plugins and skills, project knowledge you can read and forget |
 | **Other machines** | Run tasks on a host you set up. This is early and has not been run between two real machines |
 
-<!-- picture 9: Ark task with conversation and Changes panel -->
-<!-- picture 10: Ark review with score and findings -->
-<!-- picture 11: Ark editor, split, with the problem list -->
+<p align="center">
+  <img src="assets/gif/ark-task.gif" alt="Describing a task and reading the result" width="900">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/shots/ark-task-dark.png">
+    <img src="assets/shots/ark-task-light.png" alt="An Ark task: plan, review score and the changed lines" width="900">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="assets/shots/ark-new-task.png" alt="Starting a task, or picking an open issue" width="900">
+</p>
+
+<p align="center">
+  <img src="assets/shots/ark-editor.png" alt="The editor beside the conversation" width="900">
+</p>
 
 ### Providers
 
@@ -227,4 +275,4 @@ For Ark you need one provider: a Claude, Codex or Antigravity subscription, or a
 A model tends to approve its own mistakes. A second one reads the diff without that history. If only one model is available, Ark says so in the task.
 </details>
 
-<sub>All pictures use made-up data. Ararat is a student project.</sub>
+<sub>All pictures and GIFs use made-up data and show the app's screens from the development build. Ararat is a student project.</sub>
