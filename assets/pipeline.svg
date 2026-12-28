@@ -1,12 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" font-family="Segoe UI,Helvetica,Arial,sans-serif">
-<rect width="1200" height="170" rx="14" fill="#13111c" stroke="#2c2842"/>
-<path id="p" d="M170 70 H1030" stroke="#3a3560" stroke-width="2" fill="none"/>
-<g text-anchor="middle" fill="#f2efff">
-<rect x="90" y="40" width="160" height="60" rx="10" fill="#1e1b30" stroke="#5b4fa0"/><text x="170" y="76" font-size="18" font-weight="600">Task</text>
-<rect x="390" y="40" width="160" height="60" rx="10" fill="#1e1b30" stroke="#5b4fa0"/><text x="470" y="76" font-size="18" font-weight="600">Build</text>
-<rect x="650" y="40" width="160" height="60" rx="10" fill="#1e1b30" stroke="#5b4fa0"/><text x="730" y="76" font-size="18" font-weight="600">Review</text>
-<rect x="950" y="40" width="160" height="60" rx="10" fill="#1e1b30" stroke="#5b4fa0"/><text x="1030" y="76" font-size="18" font-weight="600">Verify</text>
-<g font-size="13" fill="#8f89b3"><text x="170" y="132">you describe it</text><text x="470" y="132">one worktree per builder</text><text x="730" y="132">different model than builder</text><text x="1030" y="132">tests, build, diff check</text></g>
-</g>
-<circle r="6" fill="#8d7dff"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+<path d="M0 24L24 0H1200V146L1176 170H0Z" fill="#1a1628"/>
+<path id="p" d="M150 70H1050" stroke="#52449a" stroke-width="2" fill="none"/>
+<circle r="6" fill="#ffd93d"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+<g text-anchor="middle"><path d="M60 54L74 40H240V86L226 100H60Z" fill="#2f2945" stroke="#6e6592"/><text x="150" y="77" font-family="ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="19" font-weight="700" fill="#f1eff9">Task</text><text x="150" y="130" font-size="14" fill="#b3adc7">you describe it</text><path d="M360 54L374 40H540V86L526 100H360Z" fill="#2f2945" stroke="#6e6592"/><text x="450" y="77" font-family="ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="19" font-weight="700" fill="#f1eff9">Build</text><text x="450" y="130" font-size="14" fill="#b3adc7">in its own worktree</text><path d="M660 54L674 40H840V86L826 100H660Z" fill="#2f2945" stroke="#6e6592"/><text x="750" y="77" font-family="ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="19" font-weight="700" fill="#f1eff9">Check</text><text x="750" y="130" font-size="14" fill="#b3adc7">your command, frozen copy</text><path d="M960 54L974 40H1140V86L1126 100H960Z" fill="#2f2945" stroke="#6e6592"/><text x="1050" y="77" font-family="ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="19" font-weight="700" fill="#f1eff9">Review</text><text x="1050" y="130" font-size="14" fill="#b3adc7">scored, findings P0 to P3</text></g>
 </svg>

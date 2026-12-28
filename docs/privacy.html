@@ -1,24 +1,32 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ararat privacy policy</title><link rel="stylesheet" href="style.css"></head><body><p><a href="index.html">Home</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></p>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ararat privacy policy</title><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"></head><body><p><a href="index.html">Home</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></p>
 <h1>Privacy policy</h1>
 <p>This policy explains how Ararat handles data, in particular data from your Google account. Ararat is software that you run yourself. The Ararat project does not operate a service that receives your data.</p>
 <h2>What Ararat accesses</h2>
-<p>Only if you choose to connect Google, Jenesis asks for read-only access to:</p>
+<p>Only if you choose to connect Google, Jenesis asks for read access to:</p>
 <ul>
-<li>Gmail: message headers (sender, recipients, subject) and thread information for your inbox (scope <code>gmail.readonly</code>).</li>
-<li>Google Calendar: your events (scope <code>calendar.readonly</code>).</li>
+<li>Gmail: your messages, including sender, recipients, subject, text and attachments (scope <code>gmail.readonly</code>).</li>
+<li>Google Calendar: your calendars and events (scope <code>calendar.readonly</code>).</li>
 <li>Google Tasks: your task lists and tasks (scope <code>tasks.readonly</code>).</li>
 </ul>
+<p>Write access is a separate approval that you can leave out:</p>
+<ul>
+<li>Gmail: send mail, mark, label, archive and move mail to the bin (scope <code>gmail.modify</code>, or <code>gmail.send</code> for sending only).</li>
+<li>Google Calendar: create, change and delete events in calendars you own (scope <code>calendar.events.owned</code>).</li>
+</ul>
+<p>Mail is sent only when you send it. Changes to your appointments need your approval. If you switch it on, Jenesis also keeps its own exam and deadline entries in your calendar up to date.</p>
+<h2>NotebookLM and Gemini</h2>
+<p>These two optional connections do not use the permissions above. You sign in to Google in a browser and Ararat keeps that browser's cookies on your server. These cookies give access to your whole Google account. What you send to Gemini or ask a notebook goes to Google and is handled under your Google account's terms and settings.</p>
 <h2>How the data is used</h2>
-<p>The data is used only to show you your own mail, calendar and tasks in Ararat and to answer your own requests in the app. It is not used for advertising, is not sold, and is not used to train AI models. No person at the Ararat project reads it.</p>
-<p>When you ask the Jenesis assistant a question, the relevant excerpts may be sent to the AI model provider that you configured, only to produce your answer. Choose a provider whose terms suit you; its handling of that data is governed by its own policy.</p>
+<p>The data is used only to show you your own mail, calendar and tasks in Ararat and to do what you ask in the app. It is not used for advertising, is not sold, and is not used to train AI models. No person at the Ararat project reads it.</p>
+<p>If you set up an AI model for the Jenesis assistant, your questions, what you attach and relevant excerpts of your data may be sent to that provider, only to produce your answer. Choose a provider whose terms suit you; its handling of that data is governed by its own policy.</p>
 <h2>Where it is stored</h2>
-<p>Synced Google data is kept in local databases in the Ararat runtime folder on the machine or server where you run the Ararat backend. Your Google access tokens are kept in the same private runtime folder and in your operating system's secure storage where available. Nothing is sent to the Ararat project.</p>
+<p>Synced Google data is kept in local databases in the Ararat runtime folder on the machine or server where you run the Ararat backend. Your Google access tokens and sign-in cookies are kept in private folders on the same server. Nothing is sent to the Ararat project.</p>
 <h2>Sharing</h2>
 <p>Ararat does not share Google user data with third parties, except the AI model provider you configured as described above, or where the law requires it.</p>
 <h2>Retention and deletion</h2>
-<p>Data stays until you delete it. You can disconnect Google at any time by removing Ararat at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> and deleting the Ararat runtime folder, which removes all stored copies and tokens.</p>
+<p>Data stays until you delete it. You can disconnect Google at any time by removing Ararat at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> and deleting the Ararat runtime folder and, if you used NotebookLM or Gemini, their sign-in data, and signing those sessions out in your Google account. Delete your backups too, since they contain copies of your data.</p>
 <h2>Children</h2>
 <p>Ararat is not directed at children under 13.</p>
 <h2>Changes</h2>
 <p>Changes to this policy are published on this page with a new date.</p>
-<footer>Questions or requests: open an issue at <a href="https://github.com/whos-tac/ararat-releases/issues">github.com/whos-tac/ararat-releases/issues</a>. Last updated 22 December 2026.</footer></body></html>
+<footer>Questions or requests: open an issue at <a href="https://github.com/whos-tac/ararat-releases/issues">github.com/whos-tac/ararat-releases/issues</a>. Last updated 28 December 2026.</footer></body></html>
