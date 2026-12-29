@@ -223,7 +223,7 @@ Facts about other products come from their own public pages, read in December 20
 | Tool | What it is | Where it runs | Models | Parallel agents | Review |
 |---|---|---|---|---|---|
 | **Ark** | Workspace for coding agents | Linux desktop, or a host you set up | Claude, Codex, Antigravity, API keys, custom | Worktree per builder | Part of an Auto run, together with your check |
-| [Claude Code](https://claude.com/product/claude-code) | Anthropic's coding agent | Terminal, desktop (macOS, Linux, Windows), IDEs, web, mobile, Slack, GitHub | Anthropic models | Several tasks at once; Projects (beta, Team and Enterprise) | Code Review for pull requests (Team and Enterprise, GitHub) |
+| [Claude Code](https://claude.com/product/claude-code) | Anthropic's coding agent | Terminal, desktop (macOS, Linux, Windows), IDEs, web, mobile, Slack, GitHub | Anthropic models | Several tasks at once; Projects (public beta: Pro, Max, Ultra, Team, Enterprise) | Code Review for pull requests (Team and Enterprise, GitHub) |
 | [Codex CLI](https://github.com/openai/codex) | OpenAI's open-source (Apache-2.0) terminal agent | Local, plus IDE extensions and a desktop app | ChatGPT plan or API key | Not described on its page | Not described on its page |
 | [Aider](https://aider.chat) | Terminal pair programmer | Local | Almost any model, including local ones | Not described | Runs linters and tests after each change |
 | [Cursor](https://cursor.com) | AI coding product | Desktop, CLI, web and cloud agents | Several vendors plus its own | Parallel agents, including cloud fleets | Separate pull request review product |
@@ -251,7 +251,7 @@ Facts about other products come from their own public pages, read in December 20
 - **Linux** has been used on few machines. Expect problems on other distributions and desktops.
 - **The Jenesis server is not published here**, so the Jenesis side cannot be set up from this page.
 - **Not built yet:** voice, reminders and repeats on to-dos, guests and repeating appointments, help with writing mail.
-- **KDE Plasma widgets** exist but have not been run in a real Plasma session.
+- **KDE Plasma widgets** were tested on Plasma 6.6 under X11 with made-up data, not on Wayland.
 
 ## FAQ
 
